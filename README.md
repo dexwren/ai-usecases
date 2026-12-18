@@ -1,9 +1,11 @@
-# AI应用场景
+# AI Use Cases
 
-真人怎么用 AI 干活，一个一个照着抄。免费，不用注册，提示词直接复制。
+让 AI 为你所用。
 
-在线用：https://dexwren.github.io/ai-usecases/
+12 practical ways to make money, grow your audience, and get more done. Free to use.
 
-Zorya Space 出品。另一个免费工具：[帖子参谋 PostPal](https://dexwren.github.io/postpal/)，别人分析你的帖子收 $49/月，我们免费送。
+Use it here: https://dexwren.github.io/ai-usecases/
 
-不会用？来问，有问必答，教到会为止。觉得有用，给个 Star。
+A free resource from Dex Wren, Founder & CEO of Zorya Space.
+
+← Back to [PostPal](https://dexwren.github.io/postpal/)
